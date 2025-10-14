@@ -1,4 +1,4 @@
-# Numerical Analysis — Python Labs
+# Numerical Analysis - Python Labs
 ## Description
 
 This repository contains a collection of **Numerical Analysis** laboratory assignments completed as part of a university course.
